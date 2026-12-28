@@ -73,8 +73,8 @@ keypeer/
 ## 🚀 Getting started
 
 ```bash
-git clone <repo-url>
-cd keypeer
+git clone https://github.com/Zeyad-101/Keypeer.git
+cd Keypeer
 npm install
 npm run build
 ```
@@ -100,7 +100,7 @@ Actively in development. Core crypto, storage, and the popup UI are built first;
 
 ## 📄 License
 
-MIT — do what you want with it, just don't blame me if you lose your own vault file.
+[MIT](LICENSE) — do what you want with it, just don't blame me if you lose your own vault file.
 
 ---
 
