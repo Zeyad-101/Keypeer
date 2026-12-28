@@ -96,7 +96,7 @@ If you find a security issue, please don't open a public issue — reach out pri
 
 ## 🗺️ Status
 
-Actively in development. Core crypto, storage, and the popup UI are built first; autofill and the save-prompt flow come after the vault itself is solid. See the implementation plan for the full task breakdown.
+Working: the encrypted vault, the popup, autofill and the save prompt are all in place. Still in active development.
 
 ## 📄 License
 
